@@ -86,3 +86,28 @@ $ git remote -v
 origin  git@github.com:ozzzpo/ssh-homework.git (fetch)
 origin  git@github.com:ozzzpo/ssh-homework.git (push)
 ```
+
+Добавил README, сделал первый коммит и запушил его.
+
+```console
+$ git add README.md
+$ git commit -m "init"
+[main (root-commit) b0ed018] init
+ 1 file changed, 88 insertions(+)
+ create mode 100644 README.md
+$ git push -u origin main
+To github.com:ozzzpo/ssh-homework.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+```
+
+Сразу после пуша сравнил хеши локально и на GitHub.
+
+```console
+$ git rev-parse HEAD
+b0ed018e33d0e463ac5678de35291cc8e3bec97d
+$ git ls-remote origin refs/heads/main
+b0ed018e33d0e463ac5678de35291cc8e3bec97d    refs/heads/main
+```
+
+Хеши совпали. [Первый коммит](https://github.com/ozzzpo/ssh-homework/commit/b0ed018e33d0e463ac5678de35291cc8e3bec97d) в main, вывод команд добавил следующим коммитом.
